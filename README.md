@@ -16,9 +16,9 @@
   <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/yoshitaka-k/keiga">
 </p>
 
-自分用に Image Optimization ってことで、Keiga（軽画）でも作ってみようと思って作成なぅ。
+自分用に、Image Optimization ってことで、Keiga（軽画）でも作ってみようと思って作成なぅ。
 
-フォルダや画像をドロップすると、対応形式をその場で最適化します。出力先が空なら元ファイルを上書きし、指定していれば相対パスを保ったままそちらへ書き出します。
+JPEG/PNG画像を、ドラッグ＆ドロップでフォルダごと一括最適化するRust製デスクトップアプリです。MozJPEG/oxipngによる可逆・非可逆圧縮に対応しています。
 
 <p align="center">
   <img src="assets/readme/preview.png" alt="Keiga screenshot" width="640">
